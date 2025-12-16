@@ -1,0 +1,5 @@
+{
+  "name": "Personal CIO AI",
+  "description": "An autonomous, institutional-grade portfolio manager dashboard powered by Gemini.",
+  "requestFramePermissions": []
+}
